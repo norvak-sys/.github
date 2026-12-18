@@ -64,6 +64,15 @@ Projects will be published as they mature.
 
 ---
 
+## Brand & Design Guidelines
+
+Explore the official Norvak and Vortek visual identity,
+design principles and branding standards.
+
+[Official Norvak Brandbook — V1.0](../BRANDBOOK.md)
+
+---
+
 <p align="center">
   <b>NORVAK — Built to evolve.</b>
   <br>
