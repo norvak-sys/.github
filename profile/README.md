@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/norvak-banner.png" alt="NORVAK" width="100%">
+  <img src="https://raw.githubusercontent.com/norvak-sys/.github/main/profile/assets/norvak-banner.png" alt="NORVAK" width="100%">
 </p>
 
 <h3 align="center">Engineering beyond the ordinary.</h3>
@@ -21,7 +21,7 @@ Driven by curiosity. Built with purpose.
 ## Flagship Project — VORTEK
 
 <p align="center">
-  <img src="./assets/vortek-banner.png" alt="VORTEK" width="100%">
+  <img src="https://raw.githubusercontent.com/norvak-sys/.github/main/profile/assets/vortek-banner.png" alt="VORTEK" width="100%">
 </p>
 
 Vortek is a next-generation personal AI assistant currently in active development.
