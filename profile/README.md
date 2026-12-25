@@ -24,18 +24,20 @@ Driven by curiosity. Built with purpose.
   <img src="https://raw.githubusercontent.com/norvak-sys/.github/main/profile/assets/vortek-banner.png" alt="VORTEK" width="100%">
 </p>
 
-Vortek is a modular, local-first personal AI assistant for Windows, developed with Rust and Python.
+Vortek is a modular, local-first voice assistant for Windows, developed with Rust and Python. It is published as a **source preview**: no installers, executables or models.
 
-Current development focuses on:
+| Capability | State |
+| :--- | :--- |
+| Local inference (Ollama), optional cloud inference with consent | Used by the maintainer |
+| German speech in and out with interruption | Used by the maintainer |
+| Signed hardware telemetry answers through Norvak Core | Used by the maintainer |
+| Signed runtime with a separate release approval key | Used by the maintainer |
+| Desktop perception and actions | Experimental, off by default |
+| Persistent memory, gaming mode | Not released |
 
-- Local inference with optional cloud connectivity
-- Real-time voice interaction, conversational context and interruption handling
-- Resource-aware coordination of language and speech models
-- System telemetry and contextual awareness
-- Controlled desktop interaction with explicit user approval
-- Verifiable runtime integrity and privacy-conscious architecture
+"Used by the maintainer" means one machine and one person, not a production approval. Cloud inference is not web research, and model answers can be wrong.
 
-These are development capabilities and goals, not a released product feature list. Individual components have been exercised in development; integrated live validation and release preparation are ongoing. Vortek's development repositories remain private.
+Architecture: [vortek](https://github.com/norvak-sys/vortek/blob/main/docs/ARCHITECTURE.md) · Limitations: [known limitations](https://github.com/norvak-sys/vortek/blob/main/docs/KNOWN_LIMITATIONS.md)
 
 ---
 
@@ -63,6 +65,8 @@ These are development capabilities and goals, not a released product feature lis
 
 | Project | Focus | Status |
 | :--- | :--- | :--- |
+| [Vortek](https://github.com/norvak-sys/vortek) | Voice assistant platform: gateway, cognitive runtime, voice pipeline, signed runtime | Source preview |
+| [Vortek Brain](https://github.com/norvak-sys/vortek-brain) | Conversation core: intent routing and local inference | Source preview |
 | [Norvak Core](https://github.com/norvak-sys/norvak-core) | Rust-based Windows system monitoring and signed telemetry export | Source preview |
 | [Norvak Wallpaper](https://github.com/norvak-sys/norvak-wallpaper) | Wallpaper Engine visuals and synthetic diagnostics demo | Source preview; live telemetry disabled |
 | [Norvak NAVEE](https://github.com/norvak-sys/norvak-navee) | Read-only scooter diagnostics and offline replay | Experimental source preview |
@@ -70,12 +74,17 @@ These are development capabilities and goals, not a released product feature lis
 
 ## Development Roadmap
 
-- Consolidate the Vortek voice, inference and system-awareness components into a coherent runtime.
-- Validate live telemetry, conversational behavior and resource use on real hardware.
-- Complete runtime signing, explicit approval flows and release validation.
-- Publish reviewed, appropriately licensed components as they mature.
+Planned, **not implemented**, without dates:
 
-No public Vortek binary or stable release is available yet. Experimental and planned features are not guarantees of future availability.
+| Id | Area |
+| :--- | :--- |
+| MEM-01 | Persistent memory |
+| CA10 | Cognitive orchestration and grounded intelligence |
+| RD04 | Coexistence with gaming |
+| VOICE-INT | Natural conversation intelligence |
+| RTDI-08 | Selective desktop perception |
+
+Possible long-term perspectives, not committed: CA11 (controlled autonomy) and CA12 (proactive intelligence).
 
 ---
 
