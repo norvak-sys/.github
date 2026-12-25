@@ -24,16 +24,18 @@ Driven by curiosity. Built with purpose.
   <img src="https://raw.githubusercontent.com/norvak-sys/.github/main/profile/assets/vortek-banner.png" alt="VORTEK" width="100%">
 </p>
 
-Vortek is a next-generation personal AI assistant currently in active development.
+Vortek is a modular, local-first personal AI assistant for Windows, developed with Rust and Python.
 
-Designed to unite:
+Current development focuses on:
 
-- Local-first artificial intelligence
-- Natural voice interaction
-- Intelligent memory and contextual awareness
-- System monitoring and hardware integration
-- Automation and autonomous workflows
-- Adaptive personality and modular architecture
+- Local inference with optional cloud connectivity
+- Real-time voice interaction, conversational context and interruption handling
+- Resource-aware coordination of language and speech models
+- System telemetry and contextual awareness
+- Controlled desktop interaction with explicit user approval
+- Verifiable runtime integrity and privacy-conscious architecture
+
+These are development capabilities and goals, not a released product feature list. Individual components have been exercised in development; integrated live validation and release preparation are ongoing. Vortek's development repositories remain private.
 
 ---
 
@@ -57,10 +59,23 @@ Designed to unite:
 - Intelligence without unnecessary complexity.
 - Continuous experimentation and evolution.
 
-## Development Status
+## Public Projects
 
-Norvak is currently in active development.
-Projects will be published as they mature.
+| Project | Focus | Status |
+| :--- | :--- | :--- |
+| [Norvak Core](https://github.com/norvak-sys/norvak-core) | Rust-based Windows system monitoring and signed telemetry export | Source preview |
+| [Norvak Wallpaper](https://github.com/norvak-sys/norvak-wallpaper) | Wallpaper Engine visuals and synthetic diagnostics demo | Source preview; live telemetry disabled |
+| [Norvak NAVEE](https://github.com/norvak-sys/norvak-navee) | Read-only scooter diagnostics and offline replay | Experimental source preview |
+| [Norvak Utilities](https://github.com/norvak-sys/norvak-utils) | Standalone browser and everyday utilities | Image Saver 2.2.0 source on `main` |
+
+## Development Roadmap
+
+- Consolidate the Vortek voice, inference and system-awareness components into a coherent runtime.
+- Validate live telemetry, conversational behavior and resource use on real hardware.
+- Complete runtime signing, explicit approval flows and release validation.
+- Publish reviewed, appropriately licensed components as they mature.
+
+No public Vortek binary or stable release is available yet. Experimental and planned features are not guarantees of future availability.
 
 ---
 
