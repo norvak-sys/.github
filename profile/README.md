@@ -35,7 +35,7 @@ Vortek is a modular, local-first voice assistant for Windows, developed with Rus
 | Desktop perception and actions | Experimental, off by default |
 | Persistent memory, gaming mode | Not released |
 
-"Used by the maintainer" means one machine and one person, not a production approval. Cloud inference is not web research, and model answers can be wrong.
+"Used by the maintainer" refers to a private signed build on one machine; the public source is a development state that differs from it. It is not a production approval. Cloud inference is not web research, and model answers can be wrong.
 
 Architecture: [vortek](https://github.com/norvak-sys/vortek/blob/main/docs/ARCHITECTURE.md) · Limitations: [known limitations](https://github.com/norvak-sys/vortek/blob/main/docs/KNOWN_LIMITATIONS.md)
 
@@ -74,17 +74,20 @@ Architecture: [vortek](https://github.com/norvak-sys/vortek/blob/main/docs/ARCHI
 
 ## Development Roadmap
 
-Planned, **not implemented**, without dates:
+Development and research areas. **None of them is an implemented feature**, and there are no dates.
 
 | Id | Area |
 | :--- | :--- |
-| MEM-01 | Persistent memory |
-| CA10 | Cognitive orchestration and grounded intelligence |
-| RD04 | Coexistence with gaming |
-| VOICE-INT | Natural conversation intelligence |
+| MEM-01 | Persistent memory: remembering across sessions, stored locally under the user's control |
+| VOICE-INT | Natural conversation intelligence: more natural turn taking |
+| RD04 | Gaming coexistence: running beside games without competing for the GPU |
 | RTDI-08 | Selective desktop perception |
+| CA11 | Capability and execution safety: what may be executed, and with which confirmation |
+| CA10 | Cognitive orchestration across tools and knowledge |
+| CA12 | Proactive intelligence (research) |
+| RD05 | Experimental CPU inference (research) |
 
-Possible long-term perspectives, not committed: CA11 (controlled autonomy) and CA12 (proactive intelligence).
+**CA11 is a mandatory safety precondition for active tool execution by CA10.** CA10 may not execute tools before CA11 is in place.
 
 ---
 
